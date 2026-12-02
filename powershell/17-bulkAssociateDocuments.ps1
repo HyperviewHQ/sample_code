@@ -15,7 +15,7 @@ $ClientConfigFile = Join-Path $ScriptDirectory "conf\client_credential.json"
 $HostnameConfigFile = Join-Path $ScriptDirectory "conf\hostname.json"
 
 # Input CSV
-$InputFile = Join-Path $ScriptDirectory "associations\document_associations.csv"
+$InputFile = Join-Path $ScriptDirectory "data\document_associations.csv"
 
 # Output CSV
 $OutputFile = Join-Path $ScriptDirectory "data\documentAssociationResults.csv"
